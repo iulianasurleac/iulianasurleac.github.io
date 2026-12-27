@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog — Iuliana Surleac</title>
+<meta name="description" content="Short texts by Iuliana Surleac on the voice, the breath and finding your way back to free vocal expression.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <nav class="nav" aria-label="Primary">
+    <a href="index.html" class="nav__mark">Iuliana Surleac</a>
+    <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links" id="navToggle">
+      <span></span><span></span><span></span>
+      <span class="sr-only">Menu</span>
+    </button>
+    <ul class="nav__links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="lessons.html">Services</a></li>
+      <li><a href="prices.html">Prices</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="contact.html" class="nav__cta">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+<main id="main">
+
+  <!-- BLOG -->
+  <section class="blog">
+    <div class="section-inner">
+      <p class="eyebrow">Blog</p>
+      <h2>Texts on voice, breath &amp; being heard.</h2>
+      <p class="blog__intro">Short texts I write about the voice, the body, and finding your way back to free vocal expression. <a href="#subscribe">Subscribe</a> to get each new one in your inbox.</p>
+
+      <!--
+        TO ADD A NEW TEXT: copy the whole <article class="post"> ... </article> block below,
+        paste the copy ABOVE it (newest texts go first), and replace the title and paragraphs.
+      -->
+
+      <article class="post">
+        <h3 class="post__title">Your Voice Is Your Superpower</h3>
+        <div class="post__body">
+          <p>My journey with the voice began before I even knew what was happening in my life or who I was. I remember being asked at school the famous question, “What do you want to be when you grow up?” I nervously wrote the word singer, feeling ashamed to say such a thing out loud.</p>
+          <p>Somehow, I ended up spending most of my life learning about the voice and struggling with my own beliefs about mine. I tried to find my way out by practising a lot, reading, trying new methods and paying for singing lessons and courses. At some point, it became more about helping other people, without my realising how much I still had to learn about myself in the process.</p>
+          <p>In the last few years, and especially in the last one, the way I see the human voice has changed enormously. After so many years of studying it, I was finally able to see its deeper side: how amazing it is, and how important it is for everyone who has a voice to understand its power.</p>
+          <p>After finding my way through books and methods that treated the voice as something to be fixed, I understood that sometimes what it actually needs is to be allowed to take up space and be heard, because for a very long time it wasn’t. It learned to be quiet, to hold back and to hide its vulnerability. For most people, using their voice is one of the most vulnerable things they can do. Speaking about your feelings, standing up for yourself and exposing yourself to the world in this way can be really scary. But I want to tell you that your voice is your superpower, and it deserves to take up space.</p>
+          <p>In my work, I’ve seen that many people share a fear of being heard. It shows up in different ways, such as an unbalanced body, tense muscles, a locked jaw or a lack of vocal support. If your vocal expression wasn’t supported, your body may have learned to hide it or keep it small.</p>
+          <p class="post__lead">Here is what I wish I had known at the beginning of my vocal journey:</p>
+          <div class="post__callout">
+            <p>Your voice is incredible, no matter how you or others think it sounds. It’s beautiful simply because it’s your blueprint in this world. It shows you that you are unique. The moment you allow it to exist, to take up space and to be heard, your body starts working with you to make it happen.</p>
+            <p>Did you know that we are born with a natural, reflexive connection to the diaphragm? This is one reason babies can often scream and cry for long periods without losing their voice. Fascinating, isn’t it?</p>
+            <p>You were born with everything you need within yourself for a free vocal expression. You just need to remind yourself of that, and build your confidence on it.</p>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- SUBSCRIBE -->
+  <section class="newsletter" id="subscribe">
+    <div class="section-inner newsletter__inner">
+      <div class="newsletter__copy">
+        <p class="eyebrow eyebrow--on-dark">Stay up to date</p>
+        <h2>Be the first to read my new texts.</h2>
+        <p>Sign up with your email and I’ll send my new texts straight to your inbox — no spam, just the occasional note.</p>
+      </div>
+      <form class="newsletter__form" method="POST" action="mailto:surleac.iuliana@gmail.com" enctype="text/plain">
+        <!-- Opens the visitor's email client with their address pre-filled — no backend needed. -->
+        <input type="hidden" name="Request" value="Blog subscription">
+        <label for="blog-email" class="sr-only">Your email</label>
+        <input type="email" id="blog-email" name="Email" placeholder="Your email address" required>
+        <button type="submit" class="btn btn--primary">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+</main>
+<footer class="site-footer">
+  <div class="social-links social-links--footer">
+    <a href="https://www.instagram.com/voicewithiuliana/" class="social-links__item" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></svg>
+    </a>
+    <a href="https://www.youtube.com/@isjudyhere" class="social-links__item" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 9.2 L15.2 12 L10 14.8 Z" fill="currentColor"/></svg>
+    </a>
+    <a href="https://www.tiktok.com/@voicewithiuliana" class="social-links__item" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3v10.5a2.8 2.8 0 1 1-2.2-2.74" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M14 3c0 2.6 2 4.6 4.5 4.7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </a>
+  </div>
+  <p>&copy; <span id="year"></span> Iuliana Surleac. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
